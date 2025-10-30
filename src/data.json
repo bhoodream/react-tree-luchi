@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "node_modules",
+    "children": [
+      {
+        "id": 2,
+        "name": "storybook",
+        "children": [
+          {
+            "id": 3,
+            "name": "index.js"
+          },
+          {
+            "id": 4,
+            "name": "package.json"
+          },
+          {
+            "id": 5,
+            "name": "README.md"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "public",
+    "children": [
+      {
+        "id": 7,
+        "name": "index.html"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "src",
+    "children": [
+      {
+        "id": 9,
+        "name": "App.tsx"
+      },
+      {
+        "id": 10,
+        "name": "index.tsx"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "package.json"
+  },
+  {
+    "id": 12,
+    "name": "README.md"
+  },
+  {
+    "id": 13,
+    "name": "tsconfig.json"
+  }
+]
